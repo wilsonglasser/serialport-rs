@@ -10,6 +10,10 @@ project adheres to [Semantic Versioning](https://semver.org/).
 ### Added
 ### Changed
 ### Fixed
+
+* Accept dots in serial number parsing on Windows.
+  [#381](https://github.com/serialport/serialport-rs/pull/381)
+
 ### Removed
 
 
